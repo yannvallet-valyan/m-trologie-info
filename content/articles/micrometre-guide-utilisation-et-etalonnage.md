@@ -3,14 +3,14 @@ title: Micromètre : fonctionnement, utilisation et étalonnage
 description: Comment fonctionne un micromètre d'extérieur, comment le lire, le régler avec un étalon, éviter les erreurs et l'étalonner. Guide pratique pour mesurer au micron.
 date: 2026-11-10
 category: Instruments
-related: pied-a-coulisse-guide-choix-et-verification,cales-etalon-grades-et-utilisation,incertitude-de-mesure-guide
+related: comment-choisir-un-micrometre,pied-a-coulisse-guide-choix-et-verification,cales-etalon-grades-et-utilisation
 ---
 
 ## Principe du micromètre
 
 Le **micromètre d'extérieur** mesure une dimension grâce à une vis de précision. Pour une vis de pas **0,5 mm**, un tour du tambour fait avancer la broche de 0,5 mm. Le tambour comporte 50 graduations : chacune vaut donc **0,01 mm**. Avec un vernier, on lit le 0,001 mm ; un micromètre numérique affiche directement 0,001 mm.
 
-C'est l'instrument à privilégier dès que la tolérance descend sous le dixième de millimètre, là où un [pied à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/) ne suffit plus. Retrouvez la gamme dans la catégorie [micromètres extérieurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/).
+C'est l'instrument à privilégier dès que la tolérance descend sous le dixième de millimètre, là où un [pied à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/) ne suffit plus. Retrouvez la gamme dans la catégorie [micromètres extérieurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/). Pour acheter, voir notre guide [comment choisir un micromètre](/blog/comment-choisir-un-micrometre/).
 
 ## Les types de micromètres
 
