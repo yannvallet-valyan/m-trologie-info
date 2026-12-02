@@ -2,6 +2,7 @@
 title: Pied à coulisse : bien le choisir, le lire et le vérifier
 description: Pied à coulisse numérique, à vernier ou à cadran : comment choisir, lire une mesure, éviter les erreurs courantes et vérifier ou étalonner votre instrument.
 date: 2026-11-10
+updated: 2026-11-30
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir
 ---
