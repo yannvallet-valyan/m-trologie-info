@@ -107,6 +107,7 @@ const bgLayer = `<div class="prog" aria-hidden="true"></div><div class="bg" aria
 const css = (await readFile('src/style.css', 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{}:;,>])\s*/g, '$1').replace(/;}/g, '}').trim();
 
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`;
+const authorLd = { '@type': 'Person', '@id': `${BASE}/a-propos/#auteur`, name: cfg.author, jobTitle: cfg.authorJob, url: `${BASE}/a-propos/#auteur`, knowsAbout: ['Métrologie', 'Métrologie dimensionnelle', 'Étalonnage', 'Instruments de mesure'] };
 const orgLd = { '@type': 'Organization', '@id': `${BASE}/#org`, name: cfg.name, url: `${BASE}/`, };
 
 function layout({ path, title, description, body, type = 'website', jsonld = [], robots, image }) {
@@ -151,7 +152,7 @@ ${body}
 <div class="fcols">
 <div><p class="logo"><span class="mono" aria-hidden="true">MI</span>${esc(cfg.name)}</p><p>${esc(cfg.tagline)}</p></div>
 <div><p class="eyebrow">Instruments</p><ul><li><a href="/blog/pied-a-coulisse-guide-choix-et-verification/">Pied à coulisse</a></li><li><a href="/blog/micrometre-guide-utilisation-et-etalonnage/">Micromètre</a></li><li><a href="/blog/rugosimetre-ra-rz-comment-mesurer/">Rugosimètre</a></li><li><a href="/blog/profilometre-mesure-de-profil-et-de-rugosite/">Profilomètre</a></li><li><a href="/blog/cales-etalon-grades-et-utilisation/">Cales étalon</a></li></ul></div>
-<div><p class="eyebrow">Explorer</p><ul><li><a href="/">Présentation</a></li><li><a href="/blog/">Tous les articles</a></li><li><a href="/glossaire/">Glossaire</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/rss.xml">Flux RSS</a></li><li><a href="/sitemap.xml">Plan du site</a></li></ul></div>
+<div><p class="eyebrow">Explorer</p><ul><li><a href="/">Présentation</a></li><li><a href="/blog/">Tous les articles</a></li><li><a href="/glossaire/">Glossaire</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="/rss.xml">Flux RSS</a></li><li><a href="/sitemap.xml">Plan du site</a></li></ul></div>
 <div><p class="eyebrow">Liens utiles</p><ul>${cfg.partners.map((p) => `<li><a href="${p.url}">${esc(p.name)} →</a></li>`).join('')}<li><a href="${cfg.servicesUrl}">Étalonnage COFRAC →</a></li></ul></div>
 <div><p class="eyebrow">Boutique</p><ul>${cfg.categories.slice(0, 5).map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join('')}</ul></div>
 </div>
@@ -274,6 +275,34 @@ ${partnersBox()}`;
   });
 }
 
+function legalPage() {
+  const L = cfg.legal, h = L.host;
+  const body = `<section class="hero small"><div class="w narrow">
+<nav class="bc" aria-label="Fil d'Ariane"><a href="/">Accueil</a> / <span>Mentions légales</span></nav>
+<h1>Mentions <em>légales</em>.</h1>
+</div></section>
+<section class="sec"><div class="w narrow prose">
+<h2>Éditeur du site</h2>
+<p>Le site ${esc(cfg.name)} (${esc(BASE.replace(/^https?:\/\//, ''))}) est édité par <strong>${esc(L.editor)}</strong>, ${esc(L.status.charAt(0).toLowerCase() + L.status.slice(1))}.<br>
+SIRET : ${esc(L.siret)}<br>
+Immatriculation : ${esc(L.rcs)}${L.address ? `<br>Adresse : ${esc(L.address)}` : ''}${L.email ? `<br>Contact : <a href="mailto:${esc(L.email)}">${esc(L.email)}</a>` : ''}</p>
+<p>Directeur de la publication : ${esc(L.editor)}.</p>
+<h2>Hébergement</h2>
+<p>Le site est hébergé par <strong>${esc(h.name)}</strong>, ${esc(h.address)} – <a href="${h.url}">${esc(h.url.replace(/^https?:\/\//, ''))}</a>.</p>
+<h2>Données personnelles et cookies</h2>
+<p>${esc(cfg.name)} est un site statique : il ne dépose <strong>aucun cookie</strong>, n'utilise <strong>aucun outil de mesure d'audience ni de suivi</strong>, ne contient aucun formulaire et ne collecte aucune donnée personnelle. Aucun bandeau de consentement n'est donc nécessaire.</p>
+<p>Comme tout hébergeur, ${esc(h.name)} peut enregistrer des données techniques de connexion (adresse IP, date, page demandée) à des fins de sécurité et de bon fonctionnement du service.</p>
+<h2>Propriété intellectuelle</h2>
+<p>Les textes, tableaux et illustrations de ce site sont protégés par le droit d'auteur. Toute reproduction intégrale ou substantielle sans autorisation est interdite. Les courtes citations sont autorisées avec mention de la source et un lien vers la page d'origine.</p>
+<h2>Liens externes</h2>
+<p>Le site contient des liens vers des sites tiers (boutiques, services d'étalonnage). L'éditeur n'exerce aucun contrôle sur leur contenu et ne peut en être tenu responsable.</p>
+<h2>Responsabilité</h2>
+<p>Les informations publiées sont fournies à titre informatif. Elles ne remplacent ni les normes applicables, ni les spécifications des fabricants, ni l'avis d'un laboratoire d'étalonnage.</p>
+</div></section>`;
+  return layout({ path: '/mentions-legales/', title: 'Mentions légales', description: `Mentions légales du site ${cfg.name} : éditeur, hébergeur, données personnelles (aucun cookie, aucun suivi).`, body,
+    jsonld: [{ '@context': 'https://schema.org', '@graph': [crumbs([['Accueil', '/'], ['Mentions légales', '/mentions-legales/']])] }] });
+}
+
 function aboutPage() {
   const body = `<section class="hero small"><div class="w narrow">
 <nav class="bc" aria-label="Fil d'Ariane"><a href="/">Accueil</a> / <span>À propos</span></nav>
@@ -282,6 +311,8 @@ function aboutPage() {
 <p class="lead">${esc(cfg.name)} a une ambition : devenir le site de référence francophone pour comprendre et appliquer la métrologie.</p>
 </div></section>
 <section class="sec"><div class="w narrow prose">
+<h2 id="auteur">L'auteur</h2>
+<p>Les guides de ${esc(cfg.name)} sont rédigés par <strong>${esc(cfg.author)}</strong>, ${esc(cfg.authorJob.toLowerCase())}. Ils s'appuient sur les normes et documents de référence cités ci-dessous, et sur la pratique des instruments de mesure dimensionnelle en atelier et en laboratoire.</p>
 <h2>Notre objectif</h2>
 <p>${esc(cfg.name)} est un site d'information sur la métrologie : étalonnage, incertitudes de mesure, traçabilité, normes et instruments de mesure dimensionnelle. Il s'adresse aux responsables qualité, techniciens, ingénieurs, laboratoires et étudiants.</p>
 <h2>Ressources externes</h2>
@@ -300,7 +331,7 @@ function aboutPage() {
 ${partnersBox()}`;
   return layout({
     path: '/a-propos/', title: 'À propos et démarche éditoriale', description: `Objectif du site ${cfg.name}, sources utilisées (VIM, GUM, ISO) et politique de mises à jour des articles.`, body,
-    jsonld: [{ '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'À propos', url: `${BASE}/a-propos/`, inLanguage: cfg.lang, isPartOf: { '@id': `${BASE}/#site` } }, orgLd, crumbs([['Accueil', '/'], ['À propos', '/a-propos/']])] }],
+    jsonld: [{ '@context': 'https://schema.org', '@graph': [{ '@type': 'AboutPage', name: 'À propos', url: `${BASE}/a-propos/`, inLanguage: cfg.lang, isPartOf: { '@id': `${BASE}/#site` }, mainEntity: { '@id': `${BASE}/a-propos/#auteur` } }, authorLd, orgLd, crumbs([['Accueil', '/'], ['À propos', '/a-propos/']])] }],
   });
 }
 
@@ -356,7 +387,7 @@ function articlePage(a, all) {
 <span class="tag">${esc(a.category)}</span>
 <h1>${esc(a.title)}</h1>
 <p class="lead">${esc(a.description)}</p>
-<p class="meta">Publié le <time datetime="${a.date}">${dateFr(a.date)}</time>${a.updated ? ` · Mis à jour le <time datetime="${a.updated}">${dateFr(a.updated)}</time>` : ''} · ${a.minutes} min de lecture</p>
+<p class="meta">Par <a href="/a-propos/#auteur" rel="author">${esc(cfg.author)}</a>, ${esc(cfg.authorJob.toLowerCase())} · Publié le <time datetime="${a.date}">${dateFr(a.date)}</time>${a.updated ? ` · Mis à jour le <time datetime="${a.updated}">${dateFr(a.updated)}</time>` : ''} · ${a.minutes} min de lecture</p>
 </header>
 ${a.toc.length > 2 ? `<nav class="toc" aria-label="Sommaire"><strong>Sommaire</strong><ol>${a.toc.map((t) => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>` : ''}
 <div class="prose">
@@ -367,7 +398,7 @@ ${a.html}
 ${partnersBox()}
 ${rel.length ? `<section class="sec soft"><div class="w"><p class="eyebrow">À lire aussi</p><ul class="grid">${rel.map(articleItem).join('')}</ul></div></section>` : ''}`;
   const graph = [
-    { '@type': 'Article', '@id': `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: cfg.lang, mainEntityOfPage: url, url, author: { '@type': 'Organization', name: cfg.author, url: `${BASE}/` }, publisher: { '@id': `${BASE}/#org` }, articleSection: a.category, ...(a.image ? { image: `${BASE}${a.image}` } : {}), wordCount: stripMd(a.body).split(/\s+/).length },
+    { '@type': 'Article', '@id': `${url}#article`, headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: cfg.lang, mainEntityOfPage: url, url, author: authorLd, publisher: { '@id': `${BASE}/#org` }, articleSection: a.category, ...(a.image ? { image: `${BASE}${a.image}` } : {}), wordCount: stripMd(a.body).split(/\s+/).length },
     orgLd,
     crumbs([['Accueil', '/'], ['Articles', '/blog/'], [a.title, `/blog/${a.slug}/`]]),
   ];
@@ -454,10 +485,11 @@ for (const a of arts) {
 }
 await put('glossaire/index.html', glossaryPage());
 await put('a-propos/index.html', aboutPage());
+await put('mentions-legales/index.html', legalPage());
 for (const r of Object.keys(cfg.rubriques)) await put(`rubrique/${rubSlug(r)}/index.html`, rubriquePage(r, arts));
 await put('404.html', notFound());
 const last = arts[0]?.updated || arts[0]?.date || new Date().toISOString().slice(0, 10);
-await put('sitemap.xml', sitemap([['/', last], ['/blog/', last], ['/glossaire/', last], ['/a-propos/', last], ...Object.keys(cfg.rubriques).map((r) => [rubPath(r), last]), ...arts.map((a) => [`/blog/${a.slug}/`, a.updated || a.date, [...a.body.matchAll(/!\[[^\]]*\]\((\/images\/[^\s)]+)/g)].map((m) => m[1])])]));
+await put('sitemap.xml', sitemap([['/', last], ['/blog/', last], ['/glossaire/', last], ['/a-propos/', last], ['/mentions-legales/', last], ...Object.keys(cfg.rubriques).map((r) => [rubPath(r), last]), ...arts.map((a) => [`/blog/${a.slug}/`, a.updated || a.date, [...a.body.matchAll(/!\[[^\]]*\]\((\/images\/[^\s)]+)/g)].map((m) => m[1])])]));
 await put('rss.xml', rss(arts));
 await put('robots.txt', robots);
 await put('llms.txt', llms(arts));

@@ -1,7 +1,7 @@
 ---
 title: Profilomètre : mesurer le profil, le contour et la rugosité
 description: À quoi sert un profilomètre, comment il fonctionne (contact ou optique), en quoi il diffère d'un rugosimètre, et comment choisir un profilomètre CNC comme le T4HD pour contrôler vos pièces.
-date: 2026-11-10
+date: 2026-11-24
 category: Instruments
 image: /images/profilometre-t4hd-poste-de-mesure.webp
 related: rugosimetre-ra-rz-comment-mesurer,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir

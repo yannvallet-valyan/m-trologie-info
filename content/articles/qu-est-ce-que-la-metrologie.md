@@ -53,11 +53,11 @@ Un service métrologie, ou un responsable qualité, gère généralement :
 
 En métrologie dimensionnelle, quelques instruments reviennent partout :
 
-- le [pied à coulisse](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/) ([notre guide](/blog/pied-a-coulisse-guide-choix-et-verification/)) pour les mesures courantes au centième de millimètre ;
-- le [micromètre](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/) ([notre guide](/blog/micrometre-guide-utilisation-et-etalonnage/)) pour mesurer au micron ;
+- le [pied à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/) ([voir en boutique](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/)) pour les mesures courantes au centième de millimètre ;
+- le [micromètre](/blog/micrometre-guide-utilisation-et-etalonnage/) ([voir en boutique](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/)) pour mesurer au micron ;
 - le [comparateur](https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/) pour mesurer des écarts et des défauts de forme ;
-- les [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) ([notre guide](/blog/cales-etalon-grades-et-utilisation/)) pour étalonner les précédents ;
-- le [rugosimètre](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/) ([notre guide](/blog/rugosimetre-ra-rz-comment-mesurer/)) pour l'état de surface.
+- les [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) ([guide des cales étalon](/blog/cales-etalon-grades-et-utilisation/)) pour étalonner les précédents ;
+- le [rugosimètre](/blog/rugosimetre-ra-rz-comment-mesurer/) ([voir en boutique](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/)) pour l'état de surface.
 
 Vous cherchez à vous équiper ? Découvrez les [instruments de mesure](https://b-metrology.com/categorie-produit/instruments-de-mesure/) de la boutique B Metrology, et pour l'étalonnage ou la réparation, les [services de B MESURE](https://bmesure.fr/services/).
 

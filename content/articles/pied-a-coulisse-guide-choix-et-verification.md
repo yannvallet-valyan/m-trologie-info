@@ -1,8 +1,8 @@
 ---
 title: Pied à coulisse : comment le choisir, le lire et le vérifier
 description: Comment lire un pied à coulisse (vernier, cadran, numérique), bien le choisir, éviter les erreurs de mesure et le vérifier ou l'étalonner. Guide pratique avec exemple de lecture.
-date: 2026-11-10
-updated: 2026-12-03
+date: 2026-11-13
+updated: 2026-12-01
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir
 ---
@@ -20,6 +20,17 @@ Le **pied à coulisse** est l'instrument de mesure dimensionnelle le plus répan
 | [Numérique](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-numerique/) | Afficheur LCD | 0,01 mm | Lecture directe, mise à zéro, sortie de données possible |
 
 Pour un environnement humide ou huileux, orientez-vous vers un [pied à coulisse IP67](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-ip67/), protégé contre l'eau et la poussière. Des [modèles spéciaux](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-special/) existent pour les gorges, les entraxes ou les pièces difficiles d'accès. Retrouvez toute la gamme dans la catégorie [pieds à coulisse](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/).
+
+## Comment mesurer avec un pied à coulisse
+
+Un pied à coulisse à quatre fonctions permet quatre types de mesure :
+
+- **Mesure extérieure** (épaisseur, diamètre d'un arbre) : placez la pièce au fond des grands becs, le plus près possible de la règle, et refermez jusqu'au contact sans serrer. Pour un diamètre, faites tourner légèrement la pièce et retenez la **plus petite** valeur.
+- **Mesure intérieure** (alésage, rainure) : introduisez les petits becs de côté et écartez-les jusqu'au contact. Pour un alésage, balancez légèrement l'instrument et retenez la **plus grande** valeur.
+- **Mesure de profondeur** (trou borgne, lamage) : appuyez le talon de la règle bien à plat sur la face de référence, puis descendez la jauge de profondeur jusqu'au fond.
+- **Mesure d'épaulement** (marche, décalage) : appuyez la face arrière du coulisseau contre l'épaulement et la règle sur la face de référence.
+
+Dans tous les cas, l'instrument doit rester **perpendiculaire** à la surface mesurée : une légère inclinaison ajoute une erreur de plusieurs centièmes.
 
 ## Comment lire un pied à coulisse à vernier
 
@@ -76,7 +87,7 @@ Utilisez les becs de côté, introduits dans l'alésage, puis écartez-les jusqu
 
 ### Quelle précision attendre d'un pied à coulisse ?
 
-Un pied à coulisse courant mesure à environ ±0,02 à ±0,03 mm sur 150 mm. Pour mieux, utilisez un micromètre, au micron près.
+Un pied à coulisse courant mesure à environ ±0,02 à ±0,03 mm sur 150 mm. Pour mieux, utilisez un micromètre, au micron près : voir [comment choisir un micromètre](/blog/comment-choisir-un-micrometre/).
 
 ### Pied à coulisse numérique ou à vernier ?
 

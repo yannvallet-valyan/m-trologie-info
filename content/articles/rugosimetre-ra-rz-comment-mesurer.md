@@ -1,7 +1,7 @@
 ---
 title: Rugosimètre : comment mesurer Ra et Rz, régler et étalonner
 description: Comment utiliser un rugosimètre : principe, mesure de Ra et Rz, choix de la longueur de base (cut-off), ordres de grandeur par procédé et vérification avec un étalon de rugosité.
-date: 2026-11-10
+date: 2026-11-17
 updated: 2026-12-03
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,cales-etalon-grades-et-utilisation,incertitude-de-mesure-guide
@@ -9,7 +9,7 @@ related: micrometre-guide-utilisation-et-etalonnage,cales-etalon-grades-et-utili
 
 ## Qu'est-ce que la rugosité ?
 
-La **rugosité** décrit les micro-irrégularités d'une surface usinée, de l'ordre du micromètre. Elle influence le frottement, l'étanchéité, l'usure, l'adhérence d'un revêtement et l'aspect. Elle se mesure avec un [rugosimètre](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/).
+La **rugosité** décrit les micro-irrégularités d'une surface usinée, de l'ordre du micromètre. Elle influence le frottement, l'étanchéité, l'usure, l'adhérence d'un revêtement et l'aspect. Elle se mesure avec un **rugosimètre**, appelé aussi appareil de mesure d'état de surface.
 
 ## Principe du rugosimètre
 
@@ -47,12 +47,35 @@ La **longueur de base** (ou cut-off, λc) dépend de la rugosité attendue. Des 
 
 Les définitions et conditions de mesure relèvent de la série de normes ISO 21920 (qui remplace progressivement l'ISO 4287 et l'ISO 4288). Le plan de la pièce doit préciser le paramètre, la limite et le cut-off.
 
+## Lire une indication de rugosité sur un plan
+
+Sur un dessin technique, l'exigence d'état de surface est portée par un **symbole en forme de racine carrée** (ISO 1302, remplacée par l'ISO 21920-1). On y trouve au minimum :
+
+- le **paramètre** et sa **valeur limite**, par exemple *Ra 1,6* ou *Rz 6,3* ;
+- éventuellement le **procédé** imposé (rectifié, tourné…) et la **direction des stries**.
+
+Par défaut, la valeur est une **limite supérieure** : *Ra 1,6* signifie que le Ra mesuré ne doit pas dépasser 1,6 µm. En l'absence d'indication, on applique la longueur de base normalisée correspondant à la valeur demandée.
+
 ## Bonnes pratiques de mesure
 
 1. Poser l'appareil sur une surface stable, **perpendiculairement aux stries d'usinage**.
 2. Nettoyer la surface : huile et poussières faussent le résultat.
 3. Répéter la mesure à plusieurs endroits.
 4. Contrôler l'état du **palpeur** (pointe diamant fragile, à protéger des chocs).
+
+## Comment choisir un rugosimètre
+
+Avant de comparer les modèles, partez des pièces à contrôler :
+
+1. **Portable ou de laboratoire** : un rugosimètre portable se pose directement sur la pièce, en atelier ou sur machine ; un rugosimètre stationnaire sur colonne offre une meilleure résolution, des analyses plus complètes et une meilleure répétabilité.
+2. **Paramètres disponibles** : Ra et Rz suffisent à la plupart des plans ; certains secteurs (automobile, hydraulique, aéronautique) demandent Rmr, Rk ou des paramètres d'ondulation.
+3. **Étendue et résolution verticales** : vérifiez qu'elles couvrent la plage de rugosité de vos pièces, des surfaces rectifiées aux surfaces d'ébauche.
+4. **Palpeur et accessibilité** : alésages, gorges, surfaces concaves ou petites pièces imposent un palpeur adapté (palpeur pour alésage, palpeur long, rallonge).
+5. **Avec ou sans patin** : un palpeur à patin est simple et rapide, un palpeur sans patin mesure aussi l'ondulation et les profils, avec une table plus stable.
+6. **Exploitation des résultats** : mémoire, imprimante, export vers un tableur ou un logiciel qualité.
+7. **Étalonnage et service** : choisissez une marque dont l'étalonnage et la réparation sont faciles à obtenir.
+
+Pour comparer les modèles disponibles, voir la catégorie [rugosimètres](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/) de B METROLOGY.
 
 ## Vérification et étalonnage
 
@@ -71,6 +94,10 @@ Nettoyez la surface, posez l'appareil perpendiculairement aux stries d'usinage, 
 ### Quelle est l'unité de la rugosité ?
 
 La rugosité s'exprime en micromètres (µm). Certains appareils affichent aussi des microinches (µin) : 1 µm vaut environ 39,4 µin.
+
+### Qu'est-ce qu'un rugosimètre ?
+
+C'est un appareil qui mesure l'état de surface d'une pièce : une pointe diamant parcourt la surface et l'appareil calcule des paramètres de rugosité comme Ra et Rz, exprimés en micromètres.
 
 ### Quelle différence entre Ra et Rz ?
 
