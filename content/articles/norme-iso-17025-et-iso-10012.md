@@ -45,7 +45,7 @@ L'ISO 9001 (chapitre 7.1.5 sur les ressources de surveillance et de mesure) exig
 
 ## Équiper et faire étalonner votre parc d'instruments
 
-Quelle que soit la norme, vos instruments doivent être identifiés, étalonnés et raccordés. Pour le dimensionnel, cela concerne en priorité les [pieds à coulisse](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/), [micromètres](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/), [comparateurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/), [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) et [rugosimètres](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/). La boutique [B Metrology](https://b-metrology.com/) fournit le matériel, et [B MESURE](https://bmesure.fr/services/) assure l'étalonnage COFRAC ou standard, la réparation et les certificats.
+Quelle que soit la norme, vos instruments doivent être identifiés, étalonnés et raccordés. Pour le dimensionnel, cela concerne en priorité les [pieds à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/), [micromètres](/blog/micrometre-guide-utilisation-et-etalonnage/), [comparateurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/), [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) et [rugosimètres](/blog/rugosimetre-ra-rz-comment-mesurer/). La boutique [B Metrology](https://b-metrology.com/) fournit le matériel, et [B MESURE](https://bmesure.fr/services/) assure l'étalonnage COFRAC ou standard, la réparation et les certificats.
 
 ## Questions fréquentes
 

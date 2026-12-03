@@ -2,7 +2,7 @@
 title: Micromètre : comment le lire, l'utiliser et l'étalonner
 description: Comment lire un micromètre (avec exemple), l'utiliser correctement, le régler avec un étalon et l'étalonner. Guide pratique du micromètre d'extérieur pour mesurer au micron.
 date: 2026-11-10
-updated: 2026-12-03
+updated: 2026-11-27
 category: Instruments
 related: comment-choisir-un-micrometre,pied-a-coulisse-guide-choix-et-verification,cales-etalon-grades-et-utilisation
 ---
@@ -79,4 +79,4 @@ On règle le zéro touches fermées. Pour les plages supérieures, on utilise l'
 
 ### Où acheter un micromètre ?
 
-Dans la boutique [B METROLOGY](https://b-metrology.com/), catégorie [micromètres extérieurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/) (Mahr, Tesa, Insize).
+Dans la boutique [B METROLOGY](https://b-metrology.com/), catégorie [micromètres extérieurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/) (Mahr, Tesa, Insize). Avant d'acheter, consultez notre guide [comment choisir un micromètre](/blog/comment-choisir-un-micrometre/).

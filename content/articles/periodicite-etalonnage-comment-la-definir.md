@@ -52,7 +52,7 @@ Entre deux étalonnages, une **vérification intermédiaire** rapide avec une r�
 
 ## Quels instruments étalonner en priorité ?
 
-Commencez par les instruments les plus critiques et les plus utilisés : [pieds à coulisse](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/), [micromètres](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/), [comparateurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/) et [rugosimètres](https://b-metrology.com/categorie-produit/machines-et-appareils-de-mesure/rugosimetre/). Les [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) servant de référence interne méritent un suivi particulier, car elles étalonnent les autres. Pour planifier et réaliser ces étalonnages, voir les [services de B MESURE](https://bmesure.fr/services/).
+Commencez par les instruments les plus critiques et les plus utilisés : [pieds à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/), [micromètres](/blog/micrometre-guide-utilisation-et-etalonnage/), [comparateurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/) et [rugosimètres](/blog/rugosimetre-ra-rz-comment-mesurer/). Les [cales étalon](https://b-metrology.com/categorie-produit/instruments-de-tracage-et-controles/cale-etalon/) servant de référence interne méritent un suivi particulier, car elles étalonnent les autres. Pour planifier et réaliser ces étalonnages, voir les [services de B MESURE](https://bmesure.fr/services/).
 
 ## Questions fréquentes
 

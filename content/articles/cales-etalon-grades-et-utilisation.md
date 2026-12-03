@@ -1,7 +1,7 @@
 ---
 title: Cales étalon : grades, utilisation et entretien
 description: À quoi servent les cales étalon, que signifient les grades K, 0, 1 et 2, comment les utiliser par adhérence, et comment elles servent à étalonner pieds à coulisse et micromètres.
-date: 2026-11-10
+date: 2026-11-20
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,pied-a-coulisse-guide-choix-et-verification,raccordement-metrologique-tracabilite
 ---
