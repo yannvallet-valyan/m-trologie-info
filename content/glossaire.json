@@ -200,7 +200,7 @@
  {
   "term": "Tampon fileté",
   "def": "Calibre de contrôle « entre / n'entre pas » qui permet de contrôler un taraudage.",
-  "article": null,
+  "article": "tampon-filete-bague-filetee-controle-filetage",
   "shop": "https://b-metrology.com/categorie-produit/calibres-de-controles/tampon-filete-calibres-de-controles/"
  },
  {
@@ -237,6 +237,12 @@
   "term": "Paliers à air",
   "def": "Guidage sans frottement par film d'air, utilisé sur certains instruments de précision pour réduire le bruit de fond et améliorer la répétabilité.",
   "article": "profilometre-mesure-de-profil-et-de-rugosite",
+  "shop": null
+ },
+ {
+  "term": "Bague filetée",
+  "def": "Calibre de contrôle « entre / n'entre pas » qui permet de contrôler un filetage extérieur (vis, tige filetée).",
+  "article": "tampon-filete-bague-filetee-controle-filetage",
   "shop": null
  }
 ]

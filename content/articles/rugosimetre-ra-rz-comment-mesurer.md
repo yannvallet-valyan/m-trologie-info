@@ -1,7 +1,8 @@
 ---
-title: Rugosimètre : mesurer Ra et Rz, bien régler et étalonner
-description: Comment fonctionne un rugosimètre, ce que signifient Ra, Rz et Rt, comment choisir la longueur de base (cut-off) et vérifier l'appareil avec un étalon de rugosité.
+title: Rugosimètre : comment mesurer Ra et Rz, régler et étalonner
+description: Comment utiliser un rugosimètre : principe, mesure de Ra et Rz, choix de la longueur de base (cut-off), ordres de grandeur par procédé et vérification avec un étalon de rugosité.
 date: 2026-11-10
+updated: 2026-12-03
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,cales-etalon-grades-et-utilisation,incertitude-de-mesure-guide
 ---
@@ -27,6 +28,19 @@ Il existe des rugosimètres **portables** pour l'atelier et des systèmes **stat
 
 Deux surfaces peuvent avoir le même Ra et se comporter très différemment : choisissez le paramètre demandé par le plan.
 
+## Ordres de grandeur de Ra selon le procédé
+
+À titre indicatif, et sans valeur de tolérance (le plan de la pièce fait foi) :
+
+| Procédé | Ra courant |
+|---|---|
+| Fraisage ou tournage d'ébauche | 3,2 à 12,5 µm |
+| Tournage ou fraisage de finition | 0,8 à 3,2 µm |
+| Rectification | 0,1 à 1,6 µm |
+| Rodage, polissage | moins de 0,1 µm |
+
+Un état de surface « Ra 1,6 » signifie donc que l'écart moyen du profil par rapport à la ligne moyenne est de 1,6 µm au maximum : c'est une surface de finition courante.
+
 ## Régler un rugosimètre : la longueur de base
 
 La **longueur de base** (ou cut-off, λc) dépend de la rugosité attendue. Des valeurs normalisées courantes sont 0,08 ; 0,25 ; 0,8 ; 2,5 et 8 mm. Pour un Ra compris entre 0,1 et 2 µm, on utilise généralement 0,8 mm. La longueur d'évaluation est en général de cinq longueurs de base.
@@ -49,6 +63,14 @@ Un **étalon de rugosité**, pièce dont le Ra est certifié, permet de vérifie
 Si vous devez aussi contrôler des formes, des rayons ou des contours, un profilomètre CNC mesure le profil et la rugosité sur la même pièce. Voir notre guide du [profilomètre](/blog/profilometre-mesure-de-profil-et-de-rugosite/) et la [gamme T4HD de B MESURE](https://bmesure.fr/profilometre/).
 
 ## Questions fréquentes
+
+### Comment utiliser un rugosimètre ?
+
+Nettoyez la surface, posez l'appareil perpendiculairement aux stries d'usinage, sélectionnez le paramètre (Ra, Rz) et la longueur de base demandés par le plan, lancez la mesure, puis répétez à plusieurs endroits. Vérifiez régulièrement l'appareil avec un étalon de rugosité.
+
+### Quelle est l'unité de la rugosité ?
+
+La rugosité s'exprime en micromètres (µm). Certains appareils affichent aussi des microinches (µin) : 1 µm vaut environ 39,4 µin.
 
 ### Quelle différence entre Ra et Rz ?
 

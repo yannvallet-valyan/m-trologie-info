@@ -126,6 +126,12 @@
       "shopLabel": "Voir sur B MESURE →"
     },
     {
+      "name": "Tampons et bagues filetés",
+      "blurb": "Contrôler un filetage : entre / n'entre pas, 6H, 6g.",
+      "article": "tampon-filete-bague-filetee-controle-filetage",
+      "shop": "https://b-metrology.com/categorie-produit/calibres-de-controles/tampon-filete-calibres-de-controles/"
+    },
+    {
       "name": "Cales étalon",
       "blurb": "Grades K, 0, 1, 2 : la référence de longueur d'atelier.",
       "article": "cales-etalon-grades-et-utilisation",
