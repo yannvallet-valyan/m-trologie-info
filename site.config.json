@@ -4,7 +4,7 @@
   "url": "https://www.metrologie-info.fr",
   "lang": "fr",
   "locale": "fr_FR",
-  "author": "Rédaction Métrologie Info",
+  "author": "Yann Vallet",
   "description": "Métrologie Info explique la métrologie simplement : étalonnage, incertitudes de mesure, traçabilité, ISO 17025, unités SI. Articles pratiques pour l'industrie et les laboratoires.",
   "partners": [
     {
@@ -143,5 +143,18 @@
       "article": null,
       "shop": "https://b-metrology.com/categorie-produit/instruments-de-mesure/comparateur/"
     }
-  ]
+  ],
+  "authorJob": "Rédacteur métrologie",
+  "legal": {
+    "editor": "Yann Vallet",
+    "status": "Entrepreneur individuel",
+    "siren": "800 814 782",
+    "address": "",
+    "email": "",
+    "host": {
+      "name": "Vercel Inc.",
+      "address": "440 N Barranca Ave #4133, Covina, CA 91723, États-Unis",
+      "url": "https://vercel.com"
+    }
+  }
 }
