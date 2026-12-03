@@ -1,7 +1,8 @@
 ---
-title: Micromètre : fonctionnement, utilisation et étalonnage
-description: Comment fonctionne un micromètre d'extérieur, comment le lire, le régler avec un étalon, éviter les erreurs et l'étalonner. Guide pratique pour mesurer au micron.
+title: Micromètre : comment le lire, l'utiliser et l'étalonner
+description: Comment lire un micromètre (avec exemple), l'utiliser correctement, le régler avec un étalon et l'étalonner. Guide pratique du micromètre d'extérieur pour mesurer au micron.
 date: 2026-11-10
+updated: 2026-12-03
 category: Instruments
 related: comment-choisir-un-micrometre,pied-a-coulisse-guide-choix-et-verification,cales-etalon-grades-et-utilisation
 ---
@@ -11,6 +12,16 @@ related: comment-choisir-un-micrometre,pied-a-coulisse-guide-choix-et-verificati
 Le **micromètre d'extérieur** mesure une dimension grâce à une vis de précision. Pour une vis de pas **0,5 mm**, un tour du tambour fait avancer la broche de 0,5 mm. Le tambour comporte 50 graduations : chacune vaut donc **0,01 mm**. Avec un vernier, on lit le 0,001 mm ; un micromètre numérique affiche directement 0,001 mm.
 
 C'est l'instrument à privilégier dès que la tolérance descend sous le dixième de millimètre, là où un [pied à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/) ne suffit plus. Retrouvez la gamme dans la catégorie [micromètres extérieurs](https://b-metrology.com/categorie-produit/instruments-de-mesure/micrometre-exterieur/). Pour acheter, voir notre guide [comment choisir un micromètre](/blog/comment-choisir-un-micrometre/).
+
+## Comment lire un micromètre
+
+Sur un micromètre de pas 0,5 mm gradué au centième, la lecture se fait en trois temps :
+
+1. **Les millimètres entiers** : lisez le dernier trait visible au-dessus de la ligne de référence du fût.
+2. **Le demi-millimètre** : ajoutez 0,5 mm si le trait situé sous la ligne de référence est visible.
+3. **Les centièmes** : lisez sur le tambour la graduation alignée avec la ligne de référence (chaque trait vaut 0,01 mm).
+
+*Exemple* : on voit le trait 12 mm, le trait du demi-millimètre est découvert, et le tambour indique 37. La mesure est 12 + 0,5 + 0,37 = **12,87 mm**. Sur un micromètre à vernier, un trait supplémentaire donne le millième ; sur un modèle numérique, la valeur s'affiche directement.
 
 ## Les types de micromètres
 
@@ -45,6 +56,14 @@ L'étalonnage s'appuie sur des [cales étalon](https://b-metrology.com/categorie
 Le résultat est un certificat qui donne l'écart et l'**[incertitude](/blog/incertitude-de-mesure-guide/)** à chaque point. Pour faire étalonner un micromètre (COFRAC ou standard), voir les [services de B MESURE](https://bmesure.fr/services/). Les cales de contrôle sont décrites dans notre [guide des cales étalon](/blog/cales-etalon-grades-et-utilisation/).
 
 ## Questions fréquentes
+
+### Comment lire un micromètre ?
+
+On additionne les millimètres et demi-millimètres lus sur le fût et les centièmes lus sur le tambour (voir l'exemple de lecture plus haut). Avec un vernier, on ajoute les millièmes ; un micromètre numérique affiche directement la valeur.
+
+### Quelle est la différence entre un micromètre et un pied à coulisse ?
+
+Le micromètre mesure au centième voire au millième de millimètre, contre environ 0,02 mm pour un [pied à coulisse](/blog/pied-a-coulisse-guide-choix-et-verification/). Il est plus précis mais ne couvre que 25 mm par instrument et ne mesure qu'un seul type de dimension.
 
 ### Quelle précision pour un micromètre ?
 

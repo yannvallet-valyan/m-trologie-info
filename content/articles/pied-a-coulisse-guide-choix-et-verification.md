@@ -1,8 +1,8 @@
 ---
-title: Pied à coulisse : bien le choisir, le lire et le vérifier
-description: Pied à coulisse numérique, à vernier ou à cadran : comment choisir, lire une mesure, éviter les erreurs courantes et vérifier ou étalonner votre instrument.
+title: Pied à coulisse : comment le choisir, le lire et le vérifier
+description: Comment lire un pied à coulisse (vernier, cadran, numérique), bien le choisir, éviter les erreurs de mesure et le vérifier ou l'étalonner. Guide pratique avec exemple de lecture.
 date: 2026-11-10
-updated: 2026-11-30
+updated: 2026-12-03
 category: Instruments
 related: micrometre-guide-utilisation-et-etalonnage,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir
 ---
@@ -20,6 +20,17 @@ Le **pied à coulisse** est l'instrument de mesure dimensionnelle le plus répan
 | [Numérique](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-numerique/) | Afficheur LCD | 0,01 mm | Lecture directe, mise à zéro, sortie de données possible |
 
 Pour un environnement humide ou huileux, orientez-vous vers un [pied à coulisse IP67](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-ip67/), protégé contre l'eau et la poussière. Des [modèles spéciaux](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/pied-a-coulisse-special/) existent pour les gorges, les entraxes ou les pièces difficiles d'accès. Retrouvez toute la gamme dans la catégorie [pieds à coulisse](https://b-metrology.com/categorie-produit/instruments-de-mesure/pied-a-coulisse/).
+
+## Comment lire un pied à coulisse à vernier
+
+Sur un pied à coulisse à vernier au 1/20 (résolution 0,05 mm), la lecture se fait en deux temps :
+
+1. **Les millimètres entiers** : lisez sur l'échelle principale la graduation située juste avant le zéro du vernier.
+2. **Les fractions de millimètre** : repérez la graduation du vernier qui coïncide exactement avec une graduation de l'échelle principale, puis multipliez son numéro par 0,05.
+
+*Exemple* : le zéro du vernier a dépassé la graduation 23 mm, et c'est le 7e trait du vernier qui s'aligne avec un trait de l'échelle principale. La mesure est 23 + 7 × 0,05 = **23,35 mm**.
+
+Sur un pied à coulisse à cadran, lisez les millimètres entiers sur la règle et les centièmes sur l'aiguille (un tour de cadran = 1 ou 2 mm selon le modèle). Sur un modèle numérique, la valeur s'affiche directement : vérifiez simplement le zéro et l'unité (mm ou pouce).
 
 ## Comment choisir
 
@@ -54,6 +65,14 @@ Cette vérification interne ne remplace pas l'[étalonnage](/blog/etalonnage-ver
 Pour un pied à coulisse d'atelier utilisé tous les jours, 12 mois est un point de départ courant. Un instrument stable sur plusieurs cycles peut passer à 24 mois ; un instrument soumis aux chocs ou aux copeaux peut demander 6 mois. Voir [comment définir la périodicité](/blog/periodicite-etalonnage-comment-la-definir/).
 
 ## Questions fréquentes
+
+### Comment lire un pied à coulisse ?
+
+On additionne les millimètres entiers lus sur l'échelle principale et la fraction donnée par le trait du vernier qui coïncide avec une graduation de la règle (voir l'exemple de lecture plus haut). Sur un pied à coulisse numérique, la valeur est affichée directement.
+
+### Comment mesurer un diamètre intérieur avec un pied à coulisse ?
+
+Utilisez les becs de côté, introduits dans l'alésage, puis écartez-les jusqu'au contact en cherchant le diamètre maximal (en balançant légèrement l'instrument). Pour une tolérance serrée, un [micromètre d'intérieur ou un alésomètre](/blog/micrometre-guide-utilisation-et-etalonnage/) est plus précis.
 
 ### Quelle précision attendre d'un pied à coulisse ?
 

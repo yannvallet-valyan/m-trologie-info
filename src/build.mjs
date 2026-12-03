@@ -150,6 +150,7 @@ ${body}
 <footer class="ft"><div class="w">
 <div class="fcols">
 <div><p class="logo"><span class="mono" aria-hidden="true">MI</span>${esc(cfg.name)}</p><p>${esc(cfg.tagline)}</p></div>
+<div><p class="eyebrow">Instruments</p><ul><li><a href="/blog/pied-a-coulisse-guide-choix-et-verification/">Pied à coulisse</a></li><li><a href="/blog/micrometre-guide-utilisation-et-etalonnage/">Micromètre</a></li><li><a href="/blog/rugosimetre-ra-rz-comment-mesurer/">Rugosimètre</a></li><li><a href="/blog/profilometre-mesure-de-profil-et-de-rugosite/">Profilomètre</a></li><li><a href="/blog/cales-etalon-grades-et-utilisation/">Cales étalon</a></li></ul></div>
 <div><p class="eyebrow">Explorer</p><ul><li><a href="/">Présentation</a></li><li><a href="/blog/">Tous les articles</a></li><li><a href="/glossaire/">Glossaire</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/rss.xml">Flux RSS</a></li><li><a href="/sitemap.xml">Plan du site</a></li></ul></div>
 <div><p class="eyebrow">Liens utiles</p><ul>${cfg.partners.map((p) => `<li><a href="${p.url}">${esc(p.name)} →</a></li>`).join('')}<li><a href="${cfg.servicesUrl}">Étalonnage COFRAC →</a></li></ul></div>
 <div><p class="eyebrow">Boutique</p><ul>${cfg.categories.slice(0, 5).map((c) => `<li><a href="${c.url}">${esc(c.name)}</a></li>`).join('')}</ul></div>
@@ -193,8 +194,8 @@ function homePage(arts) {
   const bySlug = (s) => arts.find((a) => a.slug === s);
   const body = `<section class="hero"><div class="w">
 <p class="badge"><i aria-hidden="true"></i>Le site d'information sur la métrologie</p>
-<h1>La référence de la <em>métrologie</em>.</h1>
-<p class="lead">Étalonnage, incertitudes, traçabilité, normes ISO, instruments de mesure : des guides rigoureux et lisibles, pour comprendre et appliquer la métrologie.</p>
+<h1>Pied à coulisse, micromètre, rugosimètre : <em>la référence de la métrologie</em>.</h1>
+<p class="lead">Comment choisir, lire, utiliser et étalonner un pied à coulisse, un micromètre ou un rugosimètre ? Des guides rigoureux et lisibles sur les instruments de mesure, l'étalonnage, les incertitudes et les normes ISO.</p>
 <p class="actions"><a class="btn" href="/blog/">Explorer les guides →</a><a class="btn ghost" href="/glossaire/">Parcourir le glossaire</a></p>
 </div></section>
 <div class="strip" aria-hidden="true"><div class="track">${strip}${strip}</div></div>
@@ -246,7 +247,7 @@ ${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}
       { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
   }];
-  return layout({ path: '/', title: 'Métrologie : étalonnage, incertitudes, instruments – le guide de référence', description: cfg.description, body, jsonld });
+  return layout({ path: '/', title: 'Pied à coulisse, micromètre, rugosimètre : guides de métrologie', description: 'Choisir, lire et étalonner un pied à coulisse, un micromètre ou un rugosimètre : guides pratiques de métrologie sur les instruments, l\'étalonnage, les incertitudes et les normes ISO.', body, jsonld });
 }
 
 function glossaryPage() {
