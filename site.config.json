@@ -147,7 +147,7 @@
   "authorJob": "Rédacteur métrologie",
   "legal": {
     "editor": "Yann Vallet",
-    "status": "Entrepreneur individuel",
+    "status": "Entrepreneur individuel (micro-entreprise)",
     "siren": "800 814 782",
     "address": "",
     "email": "",
@@ -155,6 +155,8 @@
       "name": "Vercel Inc.",
       "address": "440 N Barranca Ave #4133, Covina, CA 91723, États-Unis",
       "url": "https://vercel.com"
-    }
+    },
+    "siret": "800 814 782 00028",
+    "rcs": "800 814 782 R.C.S. Vienne"
   }
 }

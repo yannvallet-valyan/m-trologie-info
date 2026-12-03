@@ -283,8 +283,9 @@ function legalPage() {
 </div></section>
 <section class="sec"><div class="w narrow prose">
 <h2>Éditeur du site</h2>
-<p>Le site ${esc(cfg.name)} (${esc(BASE.replace(/^https?:\/\//, ''))}) est édité par <strong>${esc(L.editor)}</strong>, ${esc(L.status.toLowerCase())}.<br>
-SIREN : ${esc(L.siren)}${L.address ? `<br>Adresse : ${esc(L.address)}` : ''}${L.email ? `<br>Contact : <a href="mailto:${esc(L.email)}">${esc(L.email)}</a>` : ''}</p>
+<p>Le site ${esc(cfg.name)} (${esc(BASE.replace(/^https?:\/\//, ''))}) est édité par <strong>${esc(L.editor)}</strong>, ${esc(L.status.charAt(0).toLowerCase() + L.status.slice(1))}.<br>
+SIRET : ${esc(L.siret)}<br>
+Immatriculation : ${esc(L.rcs)}${L.address ? `<br>Adresse : ${esc(L.address)}` : ''}${L.email ? `<br>Contact : <a href="mailto:${esc(L.email)}">${esc(L.email)}</a>` : ''}</p>
 <p>Directeur de la publication : ${esc(L.editor)}.</p>
 <h2>Hébergement</h2>
 <p>Le site est hébergé par <strong>${esc(h.name)}</strong>, ${esc(h.address)} – <a href="${h.url}">${esc(h.url.replace(/^https?:\/\//, ''))}</a>.</p>
