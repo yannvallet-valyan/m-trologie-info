@@ -47,7 +47,7 @@ Sur un pied à coulisse à cadran, lisez les millimètres entiers sur la règle 
 
 1. **Étendue de mesure** : 150, 200, 300 mm ou plus. Choisissez la plus courte qui couvre votre besoin, car l'erreur augmente avec l'étendue.
 2. **Résolution** : elle doit être nettement plus fine que la tolérance à contrôler (règle usuelle : au moins 1/10 de la tolérance).
-3. **Environnement** : indice de protection, huile, copeaux.
+3. **Environnement** : indice de protection, huile, copeaux (voir notre guide [pied à coulisse numérique et IP67](/blog/pied-a-coulisse-numerique-ip67-atelier-et-entretien/)).
 4. **Becs** : acier inoxydable trempé pour la durée de vie, becs carbure pour l'usure intensive.
 5. **Marque** : Mahr, Tesa, Insize et Accretech sont des références courantes avec une bonne disponibilité des pièces et de l'étalonnage.
 
