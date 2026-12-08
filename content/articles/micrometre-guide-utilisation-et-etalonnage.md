@@ -26,7 +26,7 @@ Sur un micromètre de pas 0,5 mm gradué au centième, la lecture se fait en tro
 ## Les types de micromètres
 
 - **Micromètre d'extérieur** : le plus courant, étendues de 25 mm (0-25, 25-50, 50-75…).
-- **Micromètre d'intérieur et [alésomètre](https://b-metrology.com/categorie-produit/instruments-de-mesure/alesometre-dinterieur/)** : mesure des alésages avec précision.
+- **Micromètre d'intérieur et [alésomètre](https://b-metrology.com/categorie-produit/instruments-de-mesure/alesometre-dinterieur/)** : mesure des alésages avec précision (voir notre guide [mesurer un alésage](/blog/micrometre-interieur-alesometre-mesurer-un-alesage/)).
 - **Micromètre à touches spéciales** : filetages, engrenages, tubes.
 - **Micromètre numérique** : lecture directe, sortie de données.
 
