@@ -2,9 +2,10 @@
 title: Profilomètre : mesurer le profil, le contour et la rugosité
 description: À quoi sert un profilomètre, comment il fonctionne (contact ou optique), en quoi il diffère d'un rugosimètre, et comment choisir un profilomètre CNC comme le T4HD pour contrôler vos pièces.
 date: 2026-11-24
+updated: 2026-12-17
 category: Instruments
 image: /images/profilometre-t4hd-poste-de-mesure.webp
-related: rugosimetre-ra-rz-comment-mesurer,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir
+related: choisir-un-profilometre-t4hd-xl-aero,rugosimetre-ra-rz-comment-mesurer,incertitude-de-mesure-guide,periodicite-etalonnage-comment-la-definir
 ---
 
 ## Qu'est-ce qu'un profilomètre ?
@@ -58,6 +59,8 @@ Le **T4HD**, proposé par [B MESURE](https://bmesure.fr/profilometre/), est un s
 ### Les versions Aero : paliers à air
 
 Les versions [T4HD AERO](https://bmesure.fr/profilometre/t4hd-aero/) et [T4HD XL AERO](https://bmesure.fr/profilometre/t4hd-xl-aero/) utilisent des **paliers à air**. Le guidage sans frottement réduit le bruit de fond, ce qui convient aux surfaces très fines et aux pièces lourdes. B MESURE propose aussi la mise à niveau des T4HD existants vers la version Aero.
+
+Pour comparer les quatre modèles et savoir lequel retenir selon vos pièces, consultez notre [guide d'achat d'un profilomètre](/blog/choisir-un-profilometre-t4hd-xl-aero/).
 
 ## Bien mesurer avec un profilomètre
 
